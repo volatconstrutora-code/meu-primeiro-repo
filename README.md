@@ -4,7 +4,7 @@ Este é um repositório de prática para aprender o fluxo de Pull Requests no Gi
 
 ## Sobre
 
-Esse projeto foi criado para vocë testar como funciona o processo de:
+Esse projeto foi criado para você testar como funciona o processo de:
 
 1. Clonar um repositório
 2. Criar uma branch
